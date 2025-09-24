@@ -1,0 +1,19 @@
+[project]
+name = "financial-analyst-elevation-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.117.1",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langchain-ollama>=0.3.8",
+    "langgraph>=0.6.7",
+    "ollama>=0.5.4",
+    "pymupdf>=1.26.4",
+    "pypdf>=6.1.0",
+    "python-dotenv>=1.1.1",
+    "sqlalchemy>=2.0.43",
+    "uvicorn>=0.36.0",
+]
